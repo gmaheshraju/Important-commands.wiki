@@ -6,7 +6,7 @@ Welcome to the Important-commands wiki!
 
 So if you want to find files with a given extension in windows, this is how you would do:
 
-$> **where /r . *.java**
+$> **### where /r . *.java**
 
 output:
 
@@ -22,5 +22,5 @@ C:\Users\C5253526\ws\test\src\test\TestDateCalendar.java
 
 2)Command to copy all the notepads with .txt extensions into single notepad file.
 
-$> **copy /b *.txt all_text_files_data_into_single_text_file.txt**
+$> **### copy /b *.txt all_text_files_data_into_single_text_file.txt**
 
